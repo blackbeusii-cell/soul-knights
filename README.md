@@ -6,7 +6,6 @@ Official Terms of Service and Privacy Policy for the Soul Knights Discord Bot
 🇩🇪 Anbieterinformationen
 
 Unternehmen: AnHagar's KreativStudio
-Inhaberin: Hagar Claudia Badawi
 Rechtsform: Einzelunternehmen
 
 Bachstraße 13
