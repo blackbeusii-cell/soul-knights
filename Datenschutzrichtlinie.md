@@ -7,7 +7,6 @@
 ### 🇩🇪 Anbieterinformationen
 
 **Unternehmen:** AnHagar's KreativStudio  
-**Inhaberin:** Hagar Claudia Badawi  
 **Rechtsform:** Einzelunternehmen
 
 Bachstraße 13  
@@ -41,7 +40,6 @@ Germany
 Der Discord-Bot **Soul Knights** ist ein Produkt von AnHagar's KreativStudio und wird von folgendem Einzelunternehmen bereitgestellt:
 
 **Unternehmen:** AnHagar's KreativStudio  
-**Inhaberin und Verantwortliche:** Hagar Claudia Badawi
 
 Bachstraße 13  
 88069 Tettnang  
@@ -142,7 +140,6 @@ Diese Datenschutzerklärung kann aktualisiert werden. Die aktuelle Version wird 
 The **Soul Knights** Discord bot is a product of AnHagar's KreativStudio and is operated by the following sole proprietorship:
 
 **Business:** AnHagar's KreativStudio  
-**Owner and Data Controller:** Hagar Claudia Badawi
 
 Bachstraße 13  
 88069 Tettnang  
